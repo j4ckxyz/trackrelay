@@ -1,0 +1,13 @@
+[Unit]
+Description=TrackRelay Discord music bot
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/trackrelay
+ExecStart=%h/trackrelay/trackrelay
+Restart=always
+RestartSec=15
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
